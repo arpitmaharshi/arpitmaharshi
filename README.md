@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi 👋, I'm Arpit
 
-<!--
-**arpitmaharshi/arpitmaharshi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🚀 Full Stack Developer | MERN Stack Developer
 
-Here are some ideas to get you started:
+I'm a BCA final-year student and Full Stack Developer focused on building modern web applications using the MERN stack.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💻 Skills
+
+- HTML
+- CSS
+- JavaScript
+- React.js
+- Node.js
+- Express.js
+- MongoDB
+- Tailwind CSS
+- TypeScript
+- REST APIs
+- Git & GitHub
+
+### 🚀 Projects
+
+- E-Commerce Website
+- Authentication System
+- Admin Dashboard
+- MERN Stack Web Applications
+
+### 📫 Connect With Me
+
+- GitHub: https://github.com/arpitmaharshi
+- LinkedIn: https://www.linkedin.com/in/arpit-maharshi-868aa6423/
+- Email: arpitmaharshi8@gmail.com
