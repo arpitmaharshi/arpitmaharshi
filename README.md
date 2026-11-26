@@ -32,5 +32,3 @@ I'm a BCA final-year student and Full Stack Developer focused on building modern
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arpit-maharshi-868aa6423/)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:arpitmaharshi8@gmail.com)
 
-📊 Stats
-<p align="center"> <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=arpitmaharshi&layout=compact&theme=radical&hide_border=true" /> <img height="170" src="https://streak-stats.demolab.com/?user=arpitmaharshi&theme=radical&hide_border=true" /> </p> <p align="center"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arpitmaharshi/arpitmaharshi/output/github-snake-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/arpitmaharshi/arpitmaharshi/output/github-snake.svg" /> <img alt="snake contribution graph" src="https://raw.githubusercontent.com/arpitmaharshi/arpitmaharshi/output/github-snake.svg" /> </picture> </p>
